@@ -1,1 +1,1 @@
-# # js-_functions-and-dice-roller-programm #
+# # js_functions-and-dice-roller-programm #
